@@ -1,3 +1,18 @@
+## [0.7.0] - 2026-12-07
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Changes
+* Add SubscriptionTopicsService and the subscription topic fields by @Rabsztok in https://github.com/mailtrap/mailtrap-go/pull/45
+### Dependencies
+* Bump the actions group with 2 updates by @dependabot[bot] in https://github.com/mailtrap/mailtrap-go/pull/46
+
+## New Contributors
+* @dependabot[bot] made their first contribution in https://github.com/mailtrap/mailtrap-go/pull/46
+
+**Full Changelog**: https://github.com/mailtrap/mailtrap-go/compare/v0.6.1...v0.7.0
+
 ## [0.6.1] - 2026-11-12
 
 ## What's Changed
